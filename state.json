@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 51.17,
+    "current_balance": 53.55,
     "start_date": "Aug 26, 2026",
     "total_trades": 83,
-    "hours_saved": 53.5,
+    "hours_saved": 54.0,
     "open_positions": [
       {
         "id": "COST_1794601776",
@@ -17,17 +17,6 @@
         "risk_amount": 0.87,
         "rr_ratio": 2.5,
         "timestamp": 1794601776.01607
-      },
-      {
-        "id": "IWM_1795561265",
-        "ticker": "IWM",
-        "direction": "Long",
-        "entry_price": 267.89,
-        "invalidation": 265.5,
-        "target_price": 273.86,
-        "risk_amount": 0.95,
-        "rr_ratio": 2.5,
-        "timestamp": 1795561265.2499204
       },
       {
         "id": "AMD_1796097088",
