@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 53.55,
+    "current_balance": 52.53,
     "start_date": "Aug 26, 2026",
-    "total_trades": 83,
-    "hours_saved": 54.0,
+    "total_trades": 84,
+    "hours_saved": 54.5,
     "open_positions": [
       {
         "id": "COST_1794601776",
@@ -19,15 +19,15 @@
         "timestamp": 1794601776.01607
       },
       {
-        "id": "AMD_1796097088",
-        "ticker": "AMD",
+        "id": "TSLA_1796313130",
+        "ticker": "TSLA",
         "direction": "SHORT",
-        "entry_price": 452.92,
-        "invalidation": 472.52,
-        "target_price": 403.92,
-        "risk_amount": 1.02,
+        "entry_price": 423.49,
+        "invalidation": 428.5,
+        "target_price": 410.97,
+        "risk_amount": 1.05,
         "rr_ratio": 2.5,
-        "timestamp": 1796097088.1973937
+        "timestamp": 1796313130.7456632
       }
     ],
     "last_spy_benchmark": 100.0
