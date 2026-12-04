@@ -4,8 +4,8 @@
     "initial_balance": 100.0,
     "current_balance": 52.53,
     "start_date": "Aug 26, 2026",
-    "total_trades": 84,
-    "hours_saved": 54.5,
+    "total_trades": 85,
+    "hours_saved": 55.0,
     "open_positions": [
       {
         "id": "COST_1794601776",
@@ -28,6 +28,17 @@
         "risk_amount": 1.05,
         "rr_ratio": 2.5,
         "timestamp": 1796313130.7456632
+      },
+      {
+        "id": "SPY_1796374595",
+        "ticker": "SPY",
+        "direction": "SHORT",
+        "entry_price": 738.42,
+        "invalidation": 742.65,
+        "target_price": 727.84,
+        "risk_amount": 1.05,
+        "rr_ratio": 2.5,
+        "timestamp": 1796374595.7893834
       }
     ],
     "last_spy_benchmark": 100.0
