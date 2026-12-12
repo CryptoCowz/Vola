@@ -2,32 +2,21 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 55.48,
+    "current_balance": 56.54,
     "start_date": "Aug 26, 2026",
-    "total_trades": 88,
-    "hours_saved": 57.0,
+    "total_trades": 89,
+    "hours_saved": 57.5,
     "open_positions": [
       {
-        "id": "COST_1794601776",
-        "ticker": "COST",
-        "direction": "SHORT",
-        "entry_price": 1102.07,
-        "invalidation": 1115.93,
-        "target_price": 1067.42,
-        "risk_amount": 0.87,
-        "rr_ratio": 2.5,
-        "timestamp": 1794601776.01607
-      },
-      {
-        "id": "TSLA_1796875739",
-        "ticker": "TSLA",
+        "id": "CAT_1797057166",
+        "ticker": "CAT",
         "direction": "LONG",
-        "entry_price": 352.07,
-        "invalidation": 348.19,
-        "target_price": 342.37,
-        "risk_amount": 1.11,
+        "entry_price": 536.52,
+        "invalidation": 525.0,
+        "target_price": 507.72,
+        "risk_amount": 1.13,
         "rr_ratio": 2.5,
-        "timestamp": 1796875739.6890404
+        "timestamp": 1797057166.0006213
       }
     ],
     "last_spy_benchmark": 100.0
