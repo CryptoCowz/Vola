@@ -2,21 +2,21 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 56.54,
+    "current_balance": 55.41,
     "start_date": "Aug 26, 2026",
-    "total_trades": 89,
-    "hours_saved": 57.5,
+    "total_trades": 90,
+    "hours_saved": 58.0,
     "open_positions": [
       {
-        "id": "CAT_1797057166",
-        "ticker": "CAT",
+        "id": "NVDA_1797331745",
+        "ticker": "NVDA",
         "direction": "LONG",
-        "entry_price": 536.52,
-        "invalidation": 525.0,
-        "target_price": 507.72,
-        "risk_amount": 1.13,
+        "entry_price": 125.3,
+        "invalidation": 122.5,
+        "target_price": 118.3,
+        "risk_amount": 1.11,
         "rr_ratio": 2.5,
-        "timestamp": 1797057166.0006213
+        "timestamp": 1797331745.0118856
       }
     ],
     "last_spy_benchmark": 100.0
