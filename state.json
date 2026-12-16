@@ -2,21 +2,21 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 55.41,
+    "current_balance": 54.3,
     "start_date": "Aug 26, 2026",
-    "total_trades": 90,
-    "hours_saved": 58.5,
+    "total_trades": 91,
+    "hours_saved": 59.0,
     "open_positions": [
       {
-        "id": "NVDA_1797331745",
-        "ticker": "NVDA",
+        "id": "MARA_1797457403",
+        "ticker": "MARA",
         "direction": "LONG",
-        "entry_price": 125.3,
-        "invalidation": 122.5,
-        "target_price": 118.3,
-        "risk_amount": 1.11,
+        "entry_price": 4.33,
+        "invalidation": 3.91,
+        "target_price": 3.28,
+        "risk_amount": 1.09,
         "rr_ratio": 2.5,
-        "timestamp": 1797331745.0118856
+        "timestamp": 1797457403.3178403
       }
     ],
     "last_spy_benchmark": 100.0
