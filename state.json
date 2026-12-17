@@ -4,8 +4,8 @@
     "initial_balance": 100.0,
     "current_balance": 53.21,
     "start_date": "Aug 26, 2026",
-    "total_trades": 92,
-    "hours_saved": 59.5,
+    "total_trades": 93,
+    "hours_saved": 60.0,
     "open_positions": [
       {
         "id": "AVGO_1797531988",
@@ -17,6 +17,17 @@
         "risk_amount": 1.06,
         "rr_ratio": 2.5,
         "timestamp": 1797531988.7196362
+      },
+      {
+        "id": "COIN_1797547755",
+        "ticker": "COIN",
+        "direction": "LONG",
+        "entry_price": 88.0,
+        "invalidation": 83.8,
+        "target_price": 77.5,
+        "risk_amount": 1.06,
+        "rr_ratio": 2.5,
+        "timestamp": 1797547755.6934588
       }
     ],
     "last_spy_benchmark": 100.0
