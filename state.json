@@ -2,32 +2,21 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 53.21,
+    "current_balance": 51.09,
     "start_date": "Aug 26, 2026",
-    "total_trades": 93,
-    "hours_saved": 60.0,
+    "total_trades": 94,
+    "hours_saved": 60.5,
     "open_positions": [
       {
-        "id": "AVGO_1797531988",
-        "ticker": "AVGO",
+        "id": "META_1797617278",
+        "ticker": "META",
         "direction": "SHORT",
-        "entry_price": 385.21,
-        "invalidation": 389.0,
-        "target_price": 375.73,
-        "risk_amount": 1.06,
+        "entry_price": 707.64,
+        "invalidation": 718.5,
+        "target_price": 680.49,
+        "risk_amount": 1.02,
         "rr_ratio": 2.5,
-        "timestamp": 1797531988.7196362
-      },
-      {
-        "id": "COIN_1797547755",
-        "ticker": "COIN",
-        "direction": "LONG",
-        "entry_price": 88.0,
-        "invalidation": 83.8,
-        "target_price": 77.5,
-        "risk_amount": 1.06,
-        "rr_ratio": 2.5,
-        "timestamp": 1797547755.6934588
+        "timestamp": 1797617278.0446002
       }
     ],
     "last_spy_benchmark": 100.0
