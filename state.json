@@ -4,8 +4,8 @@
     "initial_balance": 100.0,
     "current_balance": 50.07,
     "start_date": "Aug 26, 2026",
-    "total_trades": 95,
-    "hours_saved": 61.5,
+    "total_trades": 96,
+    "hours_saved": 62.0,
     "open_positions": [
       {
         "id": "AVGO_1797889252",
@@ -17,6 +17,17 @@
         "risk_amount": 1.0,
         "rr_ratio": 2.5,
         "timestamp": 1797889252.7734046
+      },
+      {
+        "id": "AMZN_1797969342",
+        "ticker": "AMZN",
+        "direction": "SHORT",
+        "entry_price": 272.05,
+        "invalidation": 274.24,
+        "target_price": 266.58,
+        "risk_amount": 1.0,
+        "rr_ratio": 2.5,
+        "timestamp": 1797969342.1790152
       }
     ],
     "last_spy_benchmark": 100.0
