@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 50.07,
+    "current_balance": 49.07,
     "start_date": "Aug 26, 2026",
     "total_trades": 97,
-    "hours_saved": 63.5,
+    "hours_saved": 64.0,
     "open_positions": [
       {
         "id": "AVGO_1797889252",
@@ -28,17 +28,6 @@
         "risk_amount": 1.0,
         "rr_ratio": 2.5,
         "timestamp": 1797969342.1790152
-      },
-      {
-        "id": "CAT_1798054564",
-        "ticker": "CAT",
-        "direction": "SHORT",
-        "entry_price": 579.9,
-        "invalidation": 586.5,
-        "target_price": 563.4,
-        "risk_amount": 1.0,
-        "rr_ratio": 2.5,
-        "timestamp": 1798054564.6156156
       }
     ],
     "last_spy_benchmark": 100.0
