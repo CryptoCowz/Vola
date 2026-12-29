@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 48.07,
+    "current_balance": 47.11,
     "start_date": "Aug 26, 2026",
-    "total_trades": 99,
-    "hours_saved": 66.0,
+    "total_trades": 100,
+    "hours_saved": 66.5,
     "open_positions": [
       {
         "id": "AMZN_1797969342",
@@ -30,15 +30,15 @@
         "timestamp": 1798157691.3978796
       },
       {
-        "id": "CVX_1798500137",
+        "id": "CVX_1798577262",
         "ticker": "CVX",
         "direction": "SHORT",
-        "entry_price": 212.3,
-        "invalidation": 214.28,
-        "target_price": 207.35,
-        "risk_amount": 0.96,
+        "entry_price": 215.02,
+        "invalidation": 216.5,
+        "target_price": 211.32,
+        "risk_amount": 0.94,
         "rr_ratio": 2.5,
-        "timestamp": 1798500137.2789865
+        "timestamp": 1798577262.872563
       }
     ],
     "last_spy_benchmark": 100.0
