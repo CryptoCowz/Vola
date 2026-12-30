@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 47.11,
+    "current_balance": 46.13,
     "start_date": "Aug 26, 2026",
     "total_trades": 100,
-    "hours_saved": 66.5,
+    "hours_saved": 67.0,
     "open_positions": [
       {
         "id": "AMZN_1797969342",
@@ -17,17 +17,6 @@
         "risk_amount": 1.0,
         "rr_ratio": 2.5,
         "timestamp": 1797969342.1790152
-      },
-      {
-        "id": "PLTR_1798157691",
-        "ticker": "PLTR",
-        "direction": "SHORT",
-        "entry_price": 209.21,
-        "invalidation": 211.5,
-        "target_price": 203.49,
-        "risk_amount": 0.98,
-        "rr_ratio": 2.5,
-        "timestamp": 1798157691.3978796
       },
       {
         "id": "CVX_1798577262",
