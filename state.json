@@ -2,10 +2,10 @@
   "alerts": {},
   "sandbox": {
     "initial_balance": 100.0,
-    "current_balance": 46.13,
+    "current_balance": 48.43,
     "start_date": "Aug 26, 2026",
-    "total_trades": 101,
-    "hours_saved": 67.5,
+    "total_trades": 102,
+    "hours_saved": 68.0,
     "open_positions": [
       {
         "id": "AMZN_1797969342",
@@ -30,15 +30,15 @@
         "timestamp": 1798577262.872563
       },
       {
-        "id": "SPY_1798679139",
-        "ticker": "SPY",
-        "direction": "SHORT",
-        "entry_price": 738.5,
-        "invalidation": 742.5,
-        "target_price": 728.5,
-        "risk_amount": 0.92,
+        "id": "ARM_1798749140",
+        "ticker": "ARM",
+        "direction": "LONG",
+        "entry_price": 171.26,
+        "invalidation": 167.68,
+        "target_price": 162.31,
+        "risk_amount": 0.97,
         "rr_ratio": 2.5,
-        "timestamp": 1798679139.5388606
+        "timestamp": 1798749140.6795917
       }
     ],
     "last_spy_benchmark": 100.0
